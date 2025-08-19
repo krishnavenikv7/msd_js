@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobs</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">Job Portfolio</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="companies.html">Companies</a></li>
+          <li><a href="login.html" id="loginLink">Login</a></li>
+          <li><a href="register.html" id="registerLink">Register</a></li>
+          <li><button id="logoutBtn" style="display:none;">Logout</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content job-section">
+      <h2>Browse Jobs</h2>
+      <p class="welcome-msg" style="text-align:center; margin-bottom:1rem;">
+        Welcome, <span id="profileName">Guest</span>!
+      </p>
+      <div class="job-listings" id="jobs-container">
+        <!-- Job cards will be injected by script.js -->
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Job Portfolio. All rights reserved.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
